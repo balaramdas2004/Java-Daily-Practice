@@ -24,11 +24,11 @@ public class JdbcApp10
 		
 		IO.println("----------user2---------");
 		Connection con2= cp.con_Acquisition();
-		IO.println("After Asssigning Connection Object to user 1 :"+cp.v.size());
+		IO.println("After Asssigning Connection Object to user 2 :"+cp.v.size());
 		
 		IO.println("----------user3---------");
 		Connection con3= cp.con_Acquisition();
-		IO.println("After Asssigning Connection Object to user 1 :"+cp.v.size());
+		IO.println("After Asssigning Connection Object to user 3 :"+cp.v.size());
 		
 		cp.con_return(con1);
 		cp.con_return(con2);
